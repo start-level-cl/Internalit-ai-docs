@@ -67,6 +67,13 @@ Permite encadenar desarrollos dependientes (por ejemplo, una tarea de frontend q
 - El orquestador **ignora** las tarjetas bloqueadas.
 - Cuando la tarea bloqueante se mergea y pasa a `Done`, el script `unblock-ready` retira automáticamente la etiqueta `bloqueada`, añade un comentario informativo y la habilita para desarrollo inmediato en el siguiente sondeo.
 
+### 4. Runtime de Claude Code — los dos extremos del pipeline
+`board_orchestrator` (Antigravity) cubre el **desarrollo**. Los dos extremos los opera **Claude Code**:
+- **Ingesta** (`skill pm-internalit`): convierte requerimientos en issues atómicos en `📥 Backlog`, y crea por cada requerimiento un issue `[validación]` (label `validacion`, sin `agy`) que es **el único punto de control humano** — las dev issues nacen `bloqueada` dependiendo de él.
+- **Revisión** (`skill pr-review-loop` + subagente `pr_reviewer`): revisa el diff de cada PR de forma **autónoma** (`/loop 15m`) y emite la label `aprobado` / `correcciones`. Quien "asigna las etiquetas" de la sección 2 ya no es un humano, es `pr_reviewer`.
+
+Detalle completo en [Flujo Claude Code](/claude-flow/overview).
+
 ---
 
 ## 🔒 Aislamiento y Filosofía de Diseño

@@ -22,6 +22,11 @@ export default withMermaid(
           { text: 'Catálogo de Skills', link: '/skills/catalog' },
           { text: 'Herramienta board_manager.js', link: '/tooling/board-manager' }
         ]},
+        { text: 'Flujo Claude Code', items: [
+          { text: 'Extremos del Pipeline', link: '/claude-flow/overview' },
+          { text: 'Generación de Issues (pm-internalit)', link: '/claude-flow/issue-generation' },
+          { text: 'Revisión Autónoma de PRs', link: '/claude-flow/pr-review' }
+        ]},
         { text: 'Importal', items: [
           { text: 'Visión General de Importal', link: '/importal/overview' },
           { text: 'Subagentes de Importal', link: '/importal/agents' },
@@ -57,6 +62,14 @@ export default withMermaid(
             { text: 'Catálogo de 12 Subagentes', link: '/subagents/catalog' },
             { text: 'Catálogo de Skills', link: '/skills/catalog' },
             { text: 'Herramienta board_manager.js', link: '/tooling/board-manager' }
+          ]
+        },
+        {
+          text: 'Internalit — Flujo Claude Code',
+          items: [
+            { text: 'Extremos del Pipeline', link: '/claude-flow/overview' },
+            { text: 'Generación de Issues (pm-internalit)', link: '/claude-flow/issue-generation' },
+            { text: 'Revisión Autónoma de PRs (pr_reviewer)', link: '/claude-flow/pr-review' }
           ]
         },
         {
