@@ -3,8 +3,8 @@ import { withMermaid } from 'vitepress-plugin-mermaid'
 
 export default withMermaid(
   defineConfig({
-    title: 'Internalit AI Docs',
-    description: 'Documentación Oficial del Ecosistema Autónomo de Agentes, Subagentes, Skills y Orquestación GitHub Projects',
+    title: 'InspyTech AI Docs',
+    description: 'Documentación Oficial del Ecosistema Autónomo de Agentes, Subagentes y Skills para Internalit, Importal y Flowex',
     outDir: '../docs',
     cleanUrls: true,
     markdown: {
@@ -13,48 +13,66 @@ export default withMermaid(
     themeConfig: {
       nav: [
         { text: 'Inicio', link: '/' },
-        { text: 'Arquitectura', link: '/architecture/overview' },
-        { text: 'Orquestación & Tablero', items: [
+        { text: 'Internalit', items: [
+          { text: 'Arquitectura & Orquestación', link: '/architecture/overview' },
           { text: 'Ciclo de Vida de Tarjetas', link: '/orchestrator/lifecycle' },
           { text: 'Revisión por Labels (PRs)', link: '/orchestrator/pr-reviews' },
-          { text: 'Runner Autónomo (Schedule)', link: '/orchestrator/schedule-runner' },
-          { text: 'Script board_manager.js', link: '/tooling/board-manager' }
-        ]},
-        { text: 'Subagentes & Skills', items: [
+          { text: 'Runner Autónomo (/schedule)', link: '/orchestrator/schedule-runner' },
           { text: 'Catálogo de Subagentes (12)', link: '/subagents/catalog' },
-          { text: 'Catálogo de Skills', link: '/skills/catalog' }
+          { text: 'Catálogo de Skills', link: '/skills/catalog' },
+          { text: 'Herramienta board_manager.js', link: '/tooling/board-manager' }
         ]},
-        { text: 'Guía de Replicación', link: '/replication/step-by-step' },
-        { text: 'Ecosistema Repos', link: '/repos/ecosystem' }
+        { text: 'Importal', items: [
+          { text: 'Visión General de Importal', link: '/importal/overview' },
+          { text: 'Subagentes de Importal', link: '/importal/agents' },
+          { text: 'Bot de Discord (disc_bot)', link: '/importal/disc-bot' }
+        ]},
+        { text: 'Flowex', items: [
+          { text: 'Visión General de Flowex', link: '/flowex/overview' },
+          { text: 'Subagentes de Flowex', link: '/flowex/agents' },
+          { text: 'Flujos & Master Orchestrator', link: '/flowex/workflows' }
+        ]},
+        { text: 'Ecosistema & Replicación', items: [
+          { text: 'Matriz Comparativa de Agentes', link: '/ecosystem/comparison' },
+          { text: 'Guía de Replicación Paso a Paso', link: '/replication/step-by-step' },
+          { text: 'Mapa de Repositorios', link: '/repos/ecosystem' }
+        ]}
       ],
       sidebar: [
         {
-          text: 'Introducción & Arquitectura',
+          text: 'Introducción & Visión General',
           items: [
             { text: 'Resumen Ejecutivo', link: '/' },
-            { text: 'Arquitectura Global de Agentes', link: '/architecture/overview' },
-            { text: 'Mapa de Repositorios', link: '/repos/ecosystem' }
+            { text: 'Matriz Comparativa Multi-App', link: '/ecosystem/comparison' },
+            { text: 'Mapa de Repositorios InspyTech', link: '/repos/ecosystem' }
           ]
         },
         {
-          text: 'Orquestador de Tablero (AGY)',
+          text: 'Internalit — Agentes & Tablero',
           items: [
-            { text: 'Ciclo de Vida & Estados', link: '/orchestrator/lifecycle' },
+            { text: 'Arquitectura Global', link: '/architecture/overview' },
+            { text: 'Ciclo de Vida & Estados (Project 11)', link: '/orchestrator/lifecycle' },
             { text: 'Máquina de Revisión por Labels', link: '/orchestrator/pr-reviews' },
-            { text: 'Runner Autónomo & Schedule', link: '/orchestrator/schedule-runner' },
+            { text: 'Runner Autónomo (/schedule)', link: '/orchestrator/schedule-runner' },
+            { text: 'Catálogo de 12 Subagentes', link: '/subagents/catalog' },
+            { text: 'Catálogo de Skills', link: '/skills/catalog' },
             { text: 'Herramienta board_manager.js', link: '/tooling/board-manager' }
           ]
         },
         {
-          text: 'Subagentes Especializados',
+          text: 'Importal — Agentes & Discord',
           items: [
-            { text: 'Catálogo Completo (12 Subagentes)', link: '/subagents/catalog' }
+            { text: 'Visión General de Importal', link: '/importal/overview' },
+            { text: 'Subagentes Especializados', link: '/importal/agents' },
+            { text: 'Subagente & Skill disc_bot', link: '/importal/disc-bot' }
           ]
         },
         {
-          text: 'Skills & Estándares',
+          text: 'Flowex — Serverless & Master Orchestrator',
           items: [
-            { text: 'Catálogo de Skills', link: '/skills/catalog' }
+            { text: 'Visión General de Flowex', link: '/flowex/overview' },
+            { text: 'Subagentes Especializados', link: '/flowex/agents' },
+            { text: 'Master Orchestrator & Flujos', link: '/flowex/workflows' }
           ]
         },
         {
@@ -68,7 +86,7 @@ export default withMermaid(
         { icon: 'github', link: 'https://github.com/start-level-cl' }
       ],
       footer: {
-        message: 'Documentación Técnica de Agentes Autónomos — Internalit / InspyTech',
+        message: 'Portal Unificado de Documentación Técnica de Agentes Autónomos — InspyTech',
         copyright: 'Copyright © 2026 start-level-cl'
       }
     }
