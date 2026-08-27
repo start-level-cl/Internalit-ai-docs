@@ -2,6 +2,13 @@
 
 El protocolo de revisión de Pull Requests desacopla completamente al desarrollador/revisor humano del agente, utilizando **etiquetas en el Pull Request** (`aprobado` y `correcciones`) como señal de control determinista.
 
+> [!NOTE]
+> En el flujo actual quien asigna `aprobado` / `correcciones` **no es un humano**,
+> es el subagente `pr_reviewer` corriendo en un bucle de Claude Code (`/loop 15m
+> /pr-review-loop`). El control humano se hizo antes, en el issue `[validación]`
+> del requerimiento. Esta máquina de estados —la parte que consume `board_orchestrator`—
+> es idéntica. Ver [Revisión Autónoma de PRs](/claude-flow/pr-review).
+
 ---
 
 ## 🧭 Detección de Estado de Revisión
