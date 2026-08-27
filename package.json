@@ -1,0 +1,18 @@
+{
+  "name": "internalit-ai-docs",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs-src",
+    "build": "vitepress build docs-src",
+    "preview": "vitepress preview docs-src",
+    "docs:build": "vitepress build docs-src"
+  },
+  "devDependencies": {
+    "markdown-it-mathjax3": "^4.3.2",
+    "mermaid": "^11.15.0",
+    "vitepress": "^1.2.0",
+    "vitepress-plugin-mermaid": "^2.0.17"
+  }
+}
